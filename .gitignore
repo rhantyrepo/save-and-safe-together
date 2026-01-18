@@ -39,3 +39,8 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# User requested exclusions
+*.md
+*.sql
+supabase/migrations/
